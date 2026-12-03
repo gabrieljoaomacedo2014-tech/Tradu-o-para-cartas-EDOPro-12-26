@@ -1,0 +1,12 @@
+﻿EDOPro PT-BR v2.22 — Tradução comunitária não oficial
+
+1. Feche o EDOPro.
+2. Extraia todos os arquivos do ZIP para uma pasta.
+3. Execute Instalar.cmd e informe a pasta raiz do EDOPro (padrão: C:\ProjectIgnis).
+4. Abra o EDOPro no idioma Português.
+
+O instalador verifica os hashes SHA-256 e cria backups dos bancos que substitui. Ele trabalha na pasta config\languages\Português. Se a base instalada não corresponder à versão aceita, interrompe a instalação: não force a substituição dos arquivos.
+
+Escopo: 21.533 IDs distintos em 14 bancos, incluindo TCG, OCG, anime/mangá, GOAT, Speed Duel e registros complementares. Rush Duel não foi traduzido por este patch.
+
+Traduções próprias podem conter erros. Testes em duelos e revisão semântica integral ainda pendentes. Projeto independente, não afiliado à Project Ignis ou à Konami.
